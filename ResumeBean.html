@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Resume Form</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #c62828;
+                margin: 0;
+                padding: 30px;
+            }
+            .container {
+                width: 450px;
+                max-width: 100%;
+                margin: auto;
+                background-color: white;
+                padding: 30px;
+                border-radius: 12px;
+                border-top: 8px solid #7f0000;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+            }
+            h2 {
+                text-align: center;
+                color: #7f0000;
+                margin-top: 0;
+                margin-bottom: 25px;
+            }
+            label {
+                font-weight: bold;
+                color: #7f0000;
+            }
+            input[type="text"], textarea {
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                margin-bottom: 18px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+                box-sizing: border-box;
+                font-size: 14px;
+                background-color: #fff8f8;
+            }
+            input[type="text"]:focus, textarea:focus {
+                border-color: #c62828;
+                background-color: white;
+                outline: none;
+            }
+            input[type="checkbox"], input[type="radio"] {
+                accent-color: #c62828;
+            }
+            .option {
+                margin-bottom: 6px;
+            }
+            .buttons {
+                margin-top: 25px;
+                text-align: center;
+            }
+            input[type="submit"] {
+                background-color: #c62828;
+                color: white;
+                border: none;
+                padding: 10px 25px;
+                border-radius: 5px;
+                font-size: 15px;
+                cursor: pointer;
+            }
+            input[type="submit"]:hover {
+                background-color: #7f0000;
+            }
+            input[type="reset"] {
+                background-color: #e0e0e0;
+                color: black;
+                border: none;
+                padding: 10px 25px;
+                border-radius: 5px;
+                font-size: 15px;
+                cursor: pointer;
+            }
+            input[type="reset"]:hover {
+                background-color: #bdbdbd;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h2>Student Resume Form</h2>
+            <form action="ResumeController" method="POST">
+                <!-- Name -->
+                <label>Name:</label>
+                <input type="text" name="name">
+                <!-- Student ID -->
+                <label>Student ID:</label>
+                <input type="text" name="studentID">
+                <!-- Email -->
+                <label>Email:</label>
+                <input type="text" name="email">
+                <!-- Program Code -->
+                <label>Program Code:</label>
+                <input type="text" name="programCode">
+                <!-- CGPA -->
+                <label>CGPA:</label>
+                <input type="text" name="CGPA">
+                <!-- Years of Experience -->
+                <label>Years of Experience:</label>
+                <input type="text" name="yearsOfExperience">
+                <!-- Career Objective -->
+                <label>Career Objective:</label>
+                <textarea name="careerObjective" rows="4"></textarea>
+                <!-- Technical Skills -->
+                <label>Technical Skills:</label>
+                <div class="option">
+                    <input type="checkbox" name="techSkills" value="Java"> Java
+                </div>
+                <div class="option">
+                    <input type="checkbox" name="techSkills" value="Python"> Python
+                </div>
+                <div class="option">
+                    <input type="checkbox" name="techSkills" value="SQL"> SQL
+                </div>
+                <div class="option">
+                    <input type="checkbox" name="techSkills" value="Web Development"> Web Developmentopment
+                </div>
+                <br>
+                <!-- Internship Availability -->
+                <label>Available for Internship:</label>
+                <div class="option">
+                    <input type="radio" name="available" value="true"> Yes
+                </div>
+                <div class="option">
+                    <input type="radio" name="available" value="false"> No
+                </div>
+                <!-- Hidden Security Token -->
+                <input type="hidden" name="securityToken_0535" value="8">
+                <!-- Buttons -->
+                <div class="buttons">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Clear">
+                </div>
+            </form>
+        </div>
+    </body>
+</html>
+
+
+
+
+
+
